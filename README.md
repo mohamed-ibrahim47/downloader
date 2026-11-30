@@ -201,11 +201,14 @@ code runs.
 
 ## Install
 
-1. Download `downloader-<version>-windows.zip` from the [latest release](../../releases/latest).
-2. Unzip it anywhere and run **`downloader.exe`**.
+**Installer:** download `Downloader-Setup-<version>.exe`, run it, and open Downloader from the Start menu.
+Uninstall it from Windows Settings → Apps.
 
-No installer and no Python needed; FFmpeg is included. Your downloads list and settings are kept
-in `%LOCALAPPDATA%\Downloader`.
+**Portable:** download `downloader-<version>-windows.zip`, unzip it anywhere and run **`downloader.exe`**.
+
+No Python needed; FFmpeg is included. Your downloads list and settings are kept in
+`%LOCALAPPDATA%\Downloader`, so uninstalling or updating keeps them. The files aren't code-signed, so the
+first time Windows may say "Windows protected your PC": click **More info → Run anyway**.
 
 ## Run from source
 

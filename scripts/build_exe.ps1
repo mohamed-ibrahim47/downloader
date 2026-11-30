@@ -27,6 +27,18 @@ try {
     if (Test-Path $zip) { Remove-Item $zip }
     Compress-Archive -Path (Join-Path $out "dist\downloader") -DestinationPath $zip
     Write-Host "Built $zip"
+
+    # The installer needs Inno Setup's ISCC.exe: set INNO_ISCC to its path, or have it on PATH.
+    $iscc = if ($env:INNO_ISCC) { $env:INNO_ISCC } else { (Get-Command ISCC.exe -ErrorAction SilentlyContinue).Source }
+    if ($iscc) {
+        & $iscc "/DAppVersion=$version" "/DDistDir=$(Join-Path $out 'dist\downloader')" "/O$(Join-Path $out 'dist')" `
+            (Join-Path $repo "scripts\installer.iss")
+        if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed" }
+        Write-Host "Built $(Join-Path $out "dist\Downloader-Setup-$version.exe")"
+    }
+    else {
+        Write-Host "Skipped the installer: Inno Setup's ISCC.exe not found (set INNO_ISCC)."
+    }
 }
 finally {
     Pop-Location
