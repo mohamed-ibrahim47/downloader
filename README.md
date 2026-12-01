@@ -4,9 +4,9 @@
 
 # Downloader
 
-**A download manager for Windows with its own recommender, written from scratch.**<br>
+**A download manager for Windows with its own recommender, from TF-IDF to SASRec, written from scratch.**<br>
 Paste any link (a file, a YouTube video or a whole playlist) and Downloader works out what it is.<br>
-Then **For you** suggests what to watch next, ranked by models built by hand, from TF-IDF up to attention.
+Then **For you** suggests what to watch next, ranked by models built by hand, up to self-attention.
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-2563EB?logo=windows&logoColor=white)](#install)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#run-from-source)
