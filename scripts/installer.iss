@@ -1,6 +1,6 @@
 ; Inno Setup script: wraps the PyInstaller folder into one Downloader-Setup-<version>.exe.
 ; Build the exe first (scripts\build_exe.ps1), then:
-;   ISCC.exe /DAppVersion=1.8.0 /DDistDir=<build>\dist\downloader /O<output dir> scripts\installer.iss
+;   ISCC.exe /DAppVersion=1.0.0 /DDistDir=<build>\dist\downloader /O<output dir> scripts\installer.iss
 ; The app keeps its data in %LOCALAPPDATA%\Downloader, never next to the exe, so it can live in
 ; Program Files. Uninstalling leaves that data alone: reinstalling brings the list and settings back.
 
