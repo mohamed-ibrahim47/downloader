@@ -23,6 +23,10 @@ try {
         (Join-Path $repo "scripts\launcher.py")
     if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }
 
+    # Drops GPL-only Qt files; the licence notices go in the app folder, so the zip and the installer both carry them.
+    & $python (Join-Path $repo "scripts\finish_build.py") (Join-Path $out "dist\downloader")
+    if ($LASTEXITCODE -ne 0) { throw "Finishing the build failed" }
+
     $zip = Join-Path $out "dist\downloader-$version-windows.zip"
     if (Test-Path $zip) { Remove-Item $zip }
     Compress-Archive -Path (Join-Path $out "dist\downloader") -DestinationPath $zip
