@@ -6,22 +6,22 @@ Python, with no ML library and no pretrained model.
 
 | App version | Date | Recommender step |
 |---|---|---|
-| [1.8.0](#180--2026-11-21) | 2026-11-21 | **v8** sequence ranker (SASRec, attention) |
-| [1.7.0](#170--2026-11-17) | 2026-11-17 | **v7** two-tower ranker |
-| — | — | **v6** matrix factorization, studied outside the app (see 1.7.0) |
-| [1.6.0](#160--2026-11-16) | 2026-11-16 | **v5** bandits for the discovery card |
-| [1.5.0](#150--2026-11-15) | 2026-11-15 | **v4** word embeddings, "match by meaning" |
-| [1.4.0](#140--2026-11-14) | 2026-11-14 | **v3** small neural network |
-| [1.3.0](#130--2026-11-10) | 2026-11-10 | **v2** logistic regression |
-| [1.2.1](#121--2026-11-10) | 2026-11-10 | groundwork for learning |
-| [1.2.0](#120--2026-11-07) | 2026-11-07 | **v1** TF-IDF, the For you page |
-| [1.1.1](#111--2026-10-31) | 2026-10-31 | — |
-| [1.1.0](#110--2026-10-27) | 2026-10-27 | — |
-| [1.0.0](#100--2026-10-26) | 2026-10-26 | — |
+| [0.9.0](#090--2026-11-21) | 2026-11-21 | **v8** sequence ranker (SASRec, attention) |
+| [0.8.0](#080--2026-11-17) | 2026-11-17 | **v7** two-tower ranker |
+| — | — | **v6** matrix factorization, studied outside the app (see 0.8.0) |
+| [0.7.0](#070--2026-11-16) | 2026-11-16 | **v5** bandits for the discovery card |
+| [0.6.0](#060--2026-11-15) | 2026-11-15 | **v4** word embeddings, "match by meaning" |
+| [0.5.0](#050--2026-11-14) | 2026-11-14 | **v3** small neural network |
+| [0.4.0](#040--2026-11-10) | 2026-11-10 | **v2** logistic regression |
+| [0.3.1](#031--2026-11-10) | 2026-11-10 | groundwork for learning |
+| [0.3.0](#030--2026-11-07) | 2026-11-07 | **v1** TF-IDF, the For you page |
+| [0.2.1](#021--2026-10-31) | 2026-10-31 | — |
+| [0.2.0](#020--2026-10-27) | 2026-10-27 | — |
+| [0.1.0](#010--2026-10-26) | 2026-10-26 | — |
 
 ---
 
-## 1.8.0 · 2026-11-21
+## 0.9.0 · 2026-11-21
 
 **Recommender v8: a sequence ranker that reads your downloads in order.**
 
@@ -41,7 +41,7 @@ Fixes in this release:
 - "Leaned most on" is worked out fresh for every list, never left over from an older one.
 - v7 and v8 results are saved together, so the ranker in charge changes at most once per training.
 
-## 1.7.0 · 2026-11-17
+## 0.8.0 · 2026-11-17
 
 **Recommender v7: a two-tower ranker.**
 
@@ -63,7 +63,7 @@ It learns one vector per video ID, and a fresh YouTube search is full of videos 
 for yet, so it can't rank them. It lost to plain word matching for the same reason, which is what led to
 v7 working from titles instead of IDs.
 
-## 1.6.0 · 2026-11-16
+## 0.7.0 · 2026-11-16
 
 **Recommender v5: bandits pick the discovery card.**
 
@@ -86,7 +86,7 @@ Fixes in this release:
 - The bandit's state is cached between redraws of the page.
 - The logged chance of each pick is never zero, so later evaluation never divides by zero.
 
-## 1.5.0 · 2026-11-15
+## 0.6.0 · 2026-11-15
 
 **Recommender v4: match by meaning, with word embeddings trained by hand.**
 
@@ -109,7 +109,7 @@ Fixes in this release:
 - Word vectors retrain as their own task after a refresh, never in the middle of one.
 - The meaning index is reused between draws, and scoring is a plain dot product, so it's faster.
 
-## 1.4.0 · 2026-11-14
+## 0.5.0 · 2026-11-14
 
 **Recommender v3: a small neural network.**
 
@@ -123,7 +123,7 @@ Fixes in this release:
 - **Why this order?** names v3 and the starter when they are in use.
 - `scripts/rec_eval.py --activation tanh` compares activations on the same data.
 
-## 1.3.0 · 2026-11-10
+## 0.4.0 · 2026-11-10
 
 **Recommender v2: it learns from what you do.**
 
@@ -136,12 +136,12 @@ Fixes in this release:
   of weights can be compared. The .exe uses the hand-written trainer only.
 - `scripts/rec_eval.py` compares rankers on a log.
 
-## 1.2.1 · 2026-11-10
+## 0.3.1 · 2026-11-10
 
 - Each suggestion shown is logged with the refresh it came from and the kind of search that found it, so
   the learning steps that follow have the data they need.
 
-## 1.2.0 · 2026-11-07
+## 0.3.0 · 2026-11-07
 
 **Recommender v1: the For you page.**
 
@@ -162,7 +162,7 @@ Fixes in this release:
 Fixes in this release:
 - A late background result can't attach itself to a newer link in the paste bar.
 
-## 1.1.1 · 2026-10-31
+## 0.2.1 · 2026-10-31
 
 - **Clip** gets a bar with two handles; From and To follow it as you drag.
 - Pasting a video you downloaded before says so, even under a different link or as a clip of it.
@@ -172,7 +172,7 @@ Fixes in this release:
 - Sums files are looked up over `https://` only, the card says whose checksum matched, and MD5 and SHA-1
   are marked as weak checks.
 
-## 1.1.0 · 2026-10-27
+## 0.2.0 · 2026-10-27
 
 - **Clip**: download only part of a YouTube video, with exact cuts. The file is named
   `Title (1-00 to 2-30).mp4`.
@@ -183,7 +183,7 @@ Fixes in this release:
   **Delete this copy** or **Keep both**.
 - Older download lists upgrade in place.
 
-## 1.0.0 · 2026-10-26
+## 0.1.0 · 2026-10-26
 
 The first release: a rewrite of a small PyQt5 downloader from 2018.
 
