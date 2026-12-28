@@ -229,8 +229,9 @@ Close the window and downloads carry on. You get a note when something finishes 
 ## Install
 
 Download **`Downloader-Setup-1.0.0.exe`** from the
-[latest release](https://github.com/mohamed-ibrahim47/downloader/releases/latest), run it, and open Downloader
-from the Start menu. It needs 64-bit Windows 10 or 11. No Python needed, and FFmpeg is included.
+[latest release](https://github.com/mohamed-ibrahim47/downloader/releases/latest) or from
+[SourceForge](https://sourceforge.net/projects/downloader-for-you/), run it, and open Downloader from the
+Start menu. It needs 64-bit Windows 10 or 11. No Python needed, and FFmpeg is included.
 
 The installer isn't code-signed, so Windows may say "Windows protected your PC": click **More info → Run anyway**.
 The release page lists its SHA-256 if you want to check the file first.
