@@ -6,6 +6,7 @@ Python, with no ML library and no pretrained model.
 
 | App version | Date | Recommender step |
 |---|---|---|
+| [1.0.0](#100--2026-12-28) | 2026-12-28 | first public release, with a Windows installer |
 | [0.9.0](#090--2026-11-21) | 2026-11-21 | **v8** sequence ranker (SASRec, attention) |
 | [0.8.0](#080--2026-11-17) | 2026-11-17 | **v7** two-tower ranker |
 | — | — | **v6** matrix factorization, studied outside the app (see 0.8.0) |
@@ -20,6 +21,18 @@ Python, with no ML library and no pretrained model.
 | [0.1.0](#010--2026-10-26) | 2026-10-26 | — |
 
 ---
+
+## 1.0.0 · 2026-12-28
+
+**The first public release, with a Windows installer.**
+
+- `Downloader-Setup-1.0.0.exe` installs the app for 64-bit Windows 10 and 11. No Python needed, and FFmpeg
+  is included.
+- The features are the same as in 0.9.0: files, YouTube videos and playlists, clips, the queue and scheduler,
+  checksums, and the **For you** page with every ranker up to v8.
+- Uninstalling keeps your downloads list and settings.
+- The installed app has a `licenses` folder with the licences of everything it includes.
+- Earlier versions were development steps and are numbered 0.1.0 to 0.9.0.
 
 ## 0.9.0 · 2026-11-21
 

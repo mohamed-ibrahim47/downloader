@@ -228,8 +228,15 @@ Close the window and downloads carry on. You get a note when something finishes 
 
 ## Install
 
-A ready-to-run Windows download is coming soon. Until then, [run it from source](#run-from-source).
-Your downloads list and settings are kept in `%LOCALAPPDATA%\Downloader`.
+Download **`Downloader-Setup-1.0.0.exe`** from the
+[latest release](https://github.com/mohamed-ibrahim47/downloader/releases/latest), run it, and open Downloader
+from the Start menu. It needs 64-bit Windows 10 or 11. No Python needed, and FFmpeg is included.
+
+The installer isn't code-signed, so Windows may say "Windows protected your PC": click **More info → Run anyway**.
+The release page lists its SHA-256 if you want to check the file first.
+
+Your downloads list and settings are kept in `%LOCALAPPDATA%\Downloader`. Uninstalling, from Windows
+Settings → Apps, leaves them there.
 
 ## Run from source
 
@@ -283,5 +290,5 @@ sites you use and the rights of the people who made the content.
 - [Inter](https://rsms.me/inter/) by Rasmus Andersson (SIL Open Font License 1.1, see `downloader/ui/assets/fonts/OFL.txt`).
 
 <div align="center">
-<sub>MIT License · A rewrite of a little PyQt5 downloader I made back in 2018.</sub>
+<sub>MIT License · [licences of the bundled parts](licenses/THIRD-PARTY.md) · A rewrite of a little PyQt5 downloader I made back in 2018.</sub>
 </div>
